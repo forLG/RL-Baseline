@@ -1,0 +1,12 @@
+numpy==1.24.4
+torch==2.4.1
+tensorboard==2.11.2
+tyro==0.5.10
+ale-py==0.8.1
+gym==0.23.1
+gymnasium==0.29.1
+gymnasium[atari]
+gymnasium[other]
+gymnasium[accept-rom-license]
+gymnasium[mujoco]
+mujoco<3.0.0

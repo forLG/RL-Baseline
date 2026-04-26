@@ -1,0 +1,10 @@
+__pycache__/
+
+ckpts/
+runs/
+wandb/
+report/
+submit/
+
+*.zip
+*.pdf
